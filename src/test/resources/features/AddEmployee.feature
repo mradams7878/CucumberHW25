@@ -12,7 +12,7 @@ Feature: Add employees in the system
     When user enters firstname and middle name and lastname
     And user copy the employee id
     And user clicks on save button
-    Then employee is added succesfully
+    Then employee is added successfully
     When user clicks on employee list tab
     And user enters employee id
     And user clicks on search button
